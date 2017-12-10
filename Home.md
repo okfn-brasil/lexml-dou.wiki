@@ -11,3 +11,5 @@ Ferramentas para conferir fragmentos ou páginas inteiras:
 2. https://www.bing.com/toolbox/markup-validator
 3. http://linter.structured-data.org/
 
+Tutorial básico: http://schema.org/docs/gs.html 
+ou mais completo em https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/itemscope
