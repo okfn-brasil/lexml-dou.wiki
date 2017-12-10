@@ -1,5 +1,9 @@
 Lembretes:
 
+Grupo de trabalho na Europa: http://eur-lex.europa.eu/eli-register/about.html
+
+## Links
+
 * http://linter.structured-data.org/examples/
 
 Ferramentas para apoiar a redação com marcação semântica
