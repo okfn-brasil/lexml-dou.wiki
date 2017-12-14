@@ -23,3 +23,5 @@ Ver Tabela 3 da norma LexML, sobre "Identificadores de Artigo e Dispositivos de 
 * `<Paragrafo>` usa **par**`N`, por exemplo  "Art. 8-A, parágrafo único" é `art8-1_par1`.
 * `<Inciso>` (item com numeração romana), **inc**`N`....
 
+Outros, que não recebem numeração, são únicos para o documento todo: `epigrafe`, `ementa`, `preambulo`, `localdata` e `fecho`. 
+
