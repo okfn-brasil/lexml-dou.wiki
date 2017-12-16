@@ -1,5 +1,7 @@
 Lembretes:
 
+Acrescentar portaria, por exemplo [esta aqui ou mais simples](http://portal.imprensanacional.gov.br/web/guest/consulta?p_p_id=101&p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view&_101_struts_action=%2Fasset_publisher%2Fview_content&_101_returnToFullPageURL=http%3A%2F%2Fportal.imprensanacional.gov.br%2Fweb%2Fguest%2Fconsulta%3Fp_auth%3DViRmrDrj%26p_p_id%3D3%26p_p_lifecycle%3D1%26p_p_state%3Dnormal%26p_p_state_rcv%3D1&_101_assetEntryId=1067446&_101_type=content&_101_groupId=68942&_101_urlTitle=portaria-dirap-n-6-423-4pc2-de-14-de-dezembro-de-2017&_101_redirect=http%3A%2F%2Fportal.imprensanacional.gov.br%2Fweb%2Fguest%2Fconsulta%3Fp_p_id%3D3%26p_p_lifecycle%3D0%26p_p_state%3Dmaximized%26p_p_mode%3Dview%26_3_modifiedselection%3D1%26_3_keywords%3Dlei%26_3_modifieddayFrom%3D15%26_3_modifiedfrom%3D15%252F12%252F2017%26_3_modified%3D%255B20171215000000%2BTO%2B20171215235959%255D%26_3_groupId%3D0%26_3_modifiedto%3D15%252F12%252F2017%26_3_modifieddayTo%3D15%26_3_ddm_21040_pubName_pt_BR_sortable%3D%26_3_modifiedyearTo%3D2017%26_3_modifiedyearFrom%3D2017%26_3_modifiedmonthFrom%3D11%26_3_cur%3D1%26_3_struts_action%3D%252Fsearch%252Fsearch%26_3_modifiedmonthTo%3D11&inheritRedirect=true), não usa articulação e permite tabelas... Termina em assinatura.
+
 Grupo de trabalho na Europa: http://eur-lex.europa.eu/eli-register/about.html
 
 ## Links
