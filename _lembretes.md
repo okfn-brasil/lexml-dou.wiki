@@ -19,3 +19,10 @@ Ferramentas para conferir fragmentos ou páginas inteiras:
 
 Tutorial básico: http://schema.org/docs/gs.html 
 ou mais completo em https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/itemscope
+
+## 2018, sugestões de Caso de Uso
+...
+
+Textos normativos longos e com anexos:
+* [urn:lex:br:ministerio.fazenda;secretaria.receita.federal.brasil:instrucao.normativa:2016-05-06;1634](http://lexml.gov.br/urn/urn:lex:br:ministerio.fazenda;secretaria.receita.federal.brasil:instrucao.normativa:2016-05-06;1634)  (ver [transcrição do PDF](http://sijut2.receita.fazenda.gov.br/sijut2consulta/link.action?&visao=original&idAto=73658))
+* ...
