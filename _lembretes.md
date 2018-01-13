@@ -36,4 +36,4 @@ Textos normativos longos e com anexos:
    - https://gist.github.com/thinkholic/35f3b4bdcd107d0bc088b6681e39e414 (js-translation of https://gist.github.com/aunyks/8f2c2fd51cc17f342737917e1c2582e2) 
    -  https://www.savjee.be/2017/07/Writing-tiny-blockchain-in-JavaScript/
 
-* entrelaçamentos com git: pode-se manter o uso do git para dados e do blockchain para o livro de endoços. https://stackoverflow.com/questions/46192377/why-is-git-not-considered-a-block-chain
+* entrelaçamentos com git: pode-se manter o uso do git para dados e do blockchain para o livro de endoços. https://stackoverflow.com/questions/46192377/why-is-git-not-considered-a-block-chain  ... e proposta em construção, https://github.com/gitchain/gitchain
