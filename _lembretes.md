@@ -26,3 +26,14 @@ ou mais completo em https://developer.mozilla.org/en-US/docs/Web/HTML/Global_att
 Textos normativos longos e com anexos:
 * (gerado em XHTML) [urn:lex:br:ministerio.fazenda;secretaria.receita.federal.brasil:instrucao.normativa:2016-05-06;1634](http://lexml.gov.br/urn/urn:lex:br:ministerio.fazenda;secretaria.receita.federal.brasil:instrucao.normativa:2016-05-06;1634)  (ver [transcrição do PDF](http://sijut2.receita.fazenda.gov.br/sijut2consulta/link.action?&visao=original&idAto=73658))
 * ...
+
+## Blockchain
+
+* Foi lançada a v1.0 do [Hyperledger](https://en.wikipedia.org/wiki/Hyperledger) em 2017, testar https://hyperledger-fabric.readthedocs.io/en/latest/index.html
+
+* Mini-blockchains para apresentação didática:
+   - [Let’s Build the Tiniest Blockchain, In Less Than 50 Lines of Python](https://medium.com/crypto-currently/lets-build-the-tiniest-blockchain-e70965a248b)... e seus semelhantes em Javascript: 
+   - https://gist.github.com/thinkholic/35f3b4bdcd107d0bc088b6681e39e414 (js-translation of https://gist.github.com/aunyks/8f2c2fd51cc17f342737917e1c2582e2) 
+   -  https://www.savjee.be/2017/07/Writing-tiny-blockchain-in-JavaScript/
+
+* entrelaçamentos com git: pode-se manter o uso do git para dados e do blockchain para o livro de endoços. https://stackoverflow.com/questions/46192377/why-is-git-not-considered-a-block-chain
