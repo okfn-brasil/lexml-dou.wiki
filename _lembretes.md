@@ -37,3 +37,24 @@ Textos normativos longos e com anexos:
    -  https://www.savjee.be/2017/07/Writing-tiny-blockchain-in-JavaScript/
 
 * entrelaçamentos com git: pode-se manter o uso do git para dados e do blockchain para o livro de endoços. https://stackoverflow.com/questions/46192377/why-is-git-not-considered-a-block-chain  ... e proposta em construção, https://github.com/gitchain/gitchain
+
+### Blockchain em DOI e CNPJ
+
+Ver proposta em https://www.slideshare.net/sopekmir/blockchain-for-digital-identifiers
+que tomou como casos de uso o [LEI](https://en.wikipedia.org/wiki/Legal_Entity_Identifier) (identificador de organizações que tomam parte em transações que demanda resolução como o ISSN [exemplos são fake](http://lei.info/5493001KJTIIGC8Y1R12)) e o [DOI](https://en.wikipedia.org/wiki/Digital_object_identifier)... Conferência http://eurofiling.info/portal/tode2016/
+* Usou plataforma Ethereum e consenso por consórcio (3 organizações curadoras no exemplo).
+* ..
+Ver também [complemento de segunda apresentação do mesmo autor](https://www.slideshare.net/sopekmir/how-can-blockchain-amplify-digital-identifiers-improving-data-persistence-openness-and-trust-in-the-modern-world-68539778?next_slideshow=1)... Parte interessante: "Embedding Ontology into the Blockchain - Since Blockchain is a state machine - Ontology can not be an external object to the Blockchain .", inventaram um método para traduzir o RDF em Solidity. 
+
+Sugere: 
+* https://namecoin.org
+* https://blockstack.org
+* ... outros que lidam com a resolução de nomes.
+* sugere que os sistemas de ID (e resolução de URNs) são pre-requisito para aplicações descentralizadas. 
+* reforça o uso de consórcios
+
+Outros links:
+* https://en.wikipedia.org/wiki/Zooko%27s_triangle
+* https://www.xbrl.org
+
+
