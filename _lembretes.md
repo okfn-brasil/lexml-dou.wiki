@@ -56,5 +56,6 @@ Sugere:
 Outros links:
 * https://en.wikipedia.org/wiki/Zooko%27s_triangle
 * https://www.xbrl.org
+* uso do [IPNS (names) no  IPFS](https://medium.com/@yaniv_g/hosting-websites-on-ipfs-with-ipns-b94659c42b52)
 
 
