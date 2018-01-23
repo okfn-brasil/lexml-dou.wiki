@@ -4,6 +4,8 @@ Acrescentar portaria, por exemplo [esta aqui ou mais simples](http://portal.impr
 
 Grupo de trabalho na Europa: http://eur-lex.europa.eu/eli-register/about.html
 
+Priorizar [[Ferramentas e dicas do RFC Format Framework]]
+
 ## Links
 
 * http://linter.structured-data.org/examples/
