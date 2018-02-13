@@ -14,3 +14,16 @@ ver https://github.com/rfc-format/draft-iab-rfc-css-bis/issues/27
 * Conversor do XML em HTML, (instalar com pip e usar defaults) `xml2rfc RFCfile.xml --html` https://pypi.python.org/pypi/xml2rfc
 
 * Conversor de TXT em XML. Instalar com  https://pypi.python.org/pypi/id2xml/1.4.0  usar conforme `id2xml --help`
+
+-----
+
+## DICAS
+...
+
+### Dica1
+
+Adotar código de cores nos labels,
+
+![](https://cloud.githubusercontent.com/assets/557395/17673693/f6391676-632a-11e6-9971-945623b68e16.png)
+
+ver detalhes em https://github.com/frictionlessdata/implementations/blob/master/README.md#labels
